@@ -21,14 +21,13 @@ I’m interested in telecommunications, networking, embedded systems, data analy
 
 ## 📌 Featured Projects
 
-### ✈️ International Air Passengers — Time Series Analysis & Forecasting
+### ✈️ [International Air Passengers — Time Series Analysis & Forecasting](https://github.com/AbdullahAAlh/international-airpassengers-project)
 Time-series analysis and forecasting project using historical international airline passenger data.
 
-### 🤖 Sanad | سند
+### 🤖 [Sanad | سند](https://github.com/AbdullahAAlh/sanad-edu)
 AI-powered adaptive support platform designed to assist special education teachers.
 
 ## 🎯 Currently Exploring
-- Networking & Telecommunications Infrastructure
 - FPGA & VHDL
 - Hardware Security
 - Time Series Forecasting
