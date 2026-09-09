@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Abdullah A. Alhomaidan 👋
 
-<!--
-**AbdullahAAlh/AbdullahAAlh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering student specializing in **Electronics & Communications** at **Qassim University**.
 
-Here are some ideas to get you started:
+I’m interested in telecommunications, networking, embedded systems, data analysis, AI, and emerging technologies, with a focus on building practical engineering solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technical Interests
+- Telecommunications & Networking
+- Embedded Systems
+- Data Analysis & AI
+- Cloud Computing
+- Hardware Security
+
+## 💻 Tools & Technologies
+- MATLAB
+- Python
+- Arduino
+- VHDL
+- Git & GitHub
+- Cisco Packet Tracer
+
+## 📌 Featured Projects
+
+### ✈️ International Air Passengers — Time Series Analysis & Forecasting
+Time-series analysis and forecasting project using historical international airline passenger data.
+
+### 🤖 Sanad | سند
+AI-powered adaptive support platform designed to assist special education teachers.
+
+## 🎯 Currently Exploring
+- Networking & Telecommunications Infrastructure
+- FPGA & VHDL
+- Hardware Security
+- Time Series Forecasting
+- AI Applications
+
+## 🔗 Connect with Me
+[LinkedIn](https://www.linkedin.com/in/abdullah-alhomaidan0)
