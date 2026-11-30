@@ -26,6 +26,8 @@ Time-series analysis and forecasting project using historical international airl
 
 ### 🤖 [Sanad | سند](https://github.com/AbdullahAAlh/sanad-edu)
 AI-powered adaptive support platform designed to assist special education teachers.
+### 🔎 [Where’s the Evidence? | وين الدليل؟](https://github.com/AbdullahAAlh/Wain-Aldalil)
+Checks report claims against a PDF reference and shows the relevant passage and page number for review.
 
 ## 🎯 Currently Exploring
 - FPGA & VHDL
