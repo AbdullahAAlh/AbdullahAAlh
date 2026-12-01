@@ -21,12 +21,13 @@ I’m interested in telecommunications, networking, embedded systems, data analy
 
 ## 📌 Featured Projects
 
-### ✈️ [International Air Passengers — Time Series Analysis & Forecasting](https://github.com/AbdullahAAlh/international-airpassengers-project)
+### ✈️ [International Air Passengers — Time Series Analysis & Forecasting](https://github.com/AbdullahAAlh/international-airpassengers-project) · SDAIA Academy
 Time-series analysis and forecasting project using historical international airline passenger data.
 
-### 🤖 [Sanad | سند](https://github.com/AbdullahAAlh/sanad-edu)
+### 🤖 [Sanad | سند](https://github.com/AbdullahAAlh/sanad-edu) · Tuwaiq Academy
 AI-powered adaptive support platform designed to assist special education teachers.
-### 🔎 [Where’s the Evidence? | وين الدليل؟](https://github.com/AbdullahAAlh/Wain-Aldalil)
+
+### 🔎 [Where’s the Evidence? | وين الدليل؟](https://github.com/AbdullahAAlh/Wain-Aldalil) · SDAIA Academy
 Checks report claims against a PDF reference and shows the relevant passage and page number for review.
 
 ## 🎯 Currently Exploring
